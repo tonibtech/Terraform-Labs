@@ -10,7 +10,7 @@ The goal was to create a repeatable deployment that could be provisioned, valida
 
 ## Project Screenshot
 
-![Azure Service Status Website](screenshots/status-page.png)
+![Azure Service Status Website](projects/azure-status-page/screenshots/status-page.png)
 
 *Example service status webpage deployed using Terraform and Azure Storage.*
 
